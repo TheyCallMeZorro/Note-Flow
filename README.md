@@ -38,6 +38,30 @@ NoteFlow is a lightweight and elegant note management app inspired by Google Kee
 - 🎨 CustomTkinter
 - 📄 JSON Storage
 
----
+## ⚙️ Installation
 
-## 📂 Project Structure
+Follow these steps to install and run NoteFlow.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/yourusername/NoteFlow.git
+```
+
+### 2. Open Project Folder
+
+```bash
+cd NoteFlow
+```
+
+### 3. Install Required Packages
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run Application
+
+```bash
+python Main.py
+```
